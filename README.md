@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # CONUS-Nutrient-and-Chlorophyll-Modeling
 Supplementary data, manuscript figure data, and code for predictive modeling of lake Chl-a and river TN + TP at the HUC12 watershed scale across the CONUS for:<br />
 <br />Matthew Dietrich, Heather E. Golden, Jay R. Christensen, Charles R. Lane, and Michael Dumelle.
